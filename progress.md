@@ -23,4 +23,26 @@
 
 ## Next Phase
 
-Phase 2: System Architecture & Design
+## Phase 2: System Architecture & Design
+
+## Phase 3: Document Ingestion Pipeline
+
+### Step 1: Environment and Configuration
+
+- [x] Verify Python environment
+- [x] Configure environment variables
+- [x] Create centralized Settings class
+- [x] Add Pydantic validation
+- [x] Write configuration tests
+
+### Current Status
+Step 1 implementation completed.
+
+### Step 2: PDF Loading and Text Extraction
+
+- [x] Install PyMuPDF
+- [x] Implement PDF loader
+- [x] Extract text page by page
+- [x] Preserve page metadata
+- [x] Add PDF loader tests
+- [x] Document PDF extraction

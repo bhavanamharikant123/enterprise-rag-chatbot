@@ -69,3 +69,31 @@ uvicorn main:app --reload
 
 Currently in Phase 1: Project Setup.
 
+## Configuration Management
+
+Application settings are managed centrally using Pydantic Settings.
+
+Configuration is loaded from environment variables and the local `.env` file.
+
+### Configuration files
+
+- `.env`: Local application configuration and secrets.
+- `.env.example`: Configuration template.
+- `app/core/config.py`: Central settings implementation.
+
+### Configuration categories
+
+- Application settings
+- OpenAI model configuration
+- ChromaDB configuration
+- Document processing configuration
+- LangSmith tracing configuration
+
+Sensitive values such as API keys are excluded from version control.
+
+### Local setup
+
+1. Create a `.env` file using `.env.example` as a template.
+2. Configure the required API credentials.
+3. Install the project dependencies.
+4. Run the application from the project root.
