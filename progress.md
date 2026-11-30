@@ -46,3 +46,46 @@ Step 1 implementation completed.
 - [x] Preserve page metadata
 - [x] Add PDF loader tests
 - [x] Document PDF extraction
+
+
+
+### Document Ingestion
+
+- [x] PDF text extraction using PyMuPDF
+- [x] Text cleaning and normalization
+- [x] Text chunking using LangChain
+- [x] Document ingestion service
+- [x] Chunk validation
+- [ ] Embedding generation
+- [ ] Vector database storage
+### Embeddings
+
+- [x] Understand embedding fundamentals
+- [x] OpenAI embedding service
+- [x] Document embedding generation
+- [x] Query embedding generation
+
+
+### Vector Database
+
+- [x] ChromaDB installation
+- [x] Persistent collection setup
+- [x] Store document chunks
+- [x] Store metadata
+- [x] Similarity search
+- [x] Delete document vectors
+- [ ] Connect ingestion service to ChromaDB
+- [ ] Verify end-to-end ingestion
+
+### End-to-End Ingestion
+
+- [x] PDF extraction
+- [x] Text cleaning
+- [x] Text chunking
+- [x] Chunk validation
+- [x] Embedding generation
+- [x] ChromaDB persistent storage
+- [x] Integrated ingestion service
+- [ ] Duplicate detection
+- [ ] Document registry
+- [ ] Failure recovery

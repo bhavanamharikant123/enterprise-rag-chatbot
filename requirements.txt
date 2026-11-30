@@ -16,3 +16,8 @@ httpx2
 
 
 pymupdf
+langchain-text-splitters
+langchain-openai
+
+chromadb
+langchain-chroma
